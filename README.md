@@ -68,6 +68,19 @@ Nada de cadastro, senha ou checkout complicado: é escolher, colar e conversar. 
 
 ---
 
+## 🗂️ Estrutura do projeto
+
+```
+BeautyHairByJM/
+├── index.html   → estrutura da loja
+├── style.css    → todo o visual
+├── script.js    → produtos, filtros, sacola e pedido pelo Instagram
+├── img/         → fotos dos produtos, logo e ícone
+└── docs/        → capturas usadas neste README
+```
+
+---
+
 ## 🚀 Como rodar
 
 Não precisa instalar nada! 🎉
@@ -85,7 +98,7 @@ Depois é só abrir o `index.html` no navegador. Pronto, a loja está no ar no s
 
 <br>
 
-Tudo fica no bloco `CONFIGURAÇÃO` dentro do `index.html`:
+Tudo fica no bloco `CONFIGURAÇÃO` dentro do `script.js`:
 
 ```js
 const LOJA = {
@@ -95,7 +108,7 @@ const LOJA = {
 };
 ```
 
-E cada produto é uma linha na lista `PRODUTOS`, com nome, categoria, preço, foto e etiqueta (`"Novo"`, `"Destaque"`, `"Economize"`...).
+E cada produto é uma linha na lista `PRODUTOS`, com nome, categoria, preço, foto e etiqueta (`"Novo"`, `"Destaque"`, `"Economize"`...). As fotos ficam na pasta `img/`: é só trocar o arquivo.
 
 </details>
 
