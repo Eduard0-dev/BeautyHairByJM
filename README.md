@@ -14,6 +14,8 @@ Loja virtual de produtos capilares onde o carrinho termina numa conversa no Dire
 
 <br>
 
+### 🌐 [Ver a loja no ar →](https://eduard0-dev.github.io/BeautyHairByJM/)
+
 <img src="docs/inicio.jpg" alt="Página inicial da BeautyHair by JM" width="90%">
 
 </div>
